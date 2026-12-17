@@ -1,0 +1,49 @@
+name: Skill index
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - '**/SKILL.md'
+      - 'tools/build_index.py'
+  pull_request:
+    paths:
+      - '**/SKILL.md'
+      - 'tools/build_index.py'
+
+permissions:
+  contents: read
+
+jobs:
+  rebuild:
+    name: Rebuild index (main)
+    if: github.event_name == 'push' && github.actor != 'github-actions[bot]'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - name: Rebuild INDEX.md and skills.json
+        run: python3 tools/build_index.py
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add INDEX.md skills.json
+          if git diff --cached --quiet; then
+            echo "Index already up to date."
+          else
+            git commit -m "Rebuild skill index"
+            git push
+          fi
+
+  check:
+    name: Check index freshness (PR)
+    if: github.event_name == 'pull_request'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Fail if INDEX.md or skills.json is stale
+        run: |
+          python3 tools/build_index.py
+          git diff --exit-code -- INDEX.md skills.json
