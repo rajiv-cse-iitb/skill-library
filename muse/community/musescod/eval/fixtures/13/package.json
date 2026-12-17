@@ -1,0 +1,8 @@
+{
+  "name": "eval-scope-13",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node --test"
+  }
+}

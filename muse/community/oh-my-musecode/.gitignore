@@ -1,0 +1,7 @@
+.host/
+target/
+.drafts/
+*.bak
+.DS_Store
+trajectory-*.json
+/dist-release/

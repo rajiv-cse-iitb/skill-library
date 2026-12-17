@@ -1,0 +1,405 @@
+{
+  "name": "avivsinai-marketplace",
+  "owner": {
+    "name": "Aviv Sinai"
+  },
+  "metadata": {
+    "description": "Skills and plugins for AI coding assistants",
+    "version": "1.0.0"
+  },
+  "interface": {
+    "displayName": "Aviv Sinai's Plugin Marketplace"
+  },
+  "plugins": [
+    {
+      "name": "amq-cli",
+      "description": "Agent Message Queue - file-based inter-agent messaging with co-op mode, cross-project federation, and orchestrator integrations (Symphony, Kanban).",
+      "repository": "https://github.com/avivsinai/agent-message-queue",
+      "source": {
+        "source": "github",
+        "repo": "avivsinai/agent-message-queue",
+        "ref": "main",
+        "sha": "1e6293ddb3bbdd30daf5dc8692edc490cf9aae67"
+      },
+      "version": "1e6293ddb3bb",
+      "keywords": [
+        "messaging",
+        "agents",
+        "maildir",
+        "queue",
+        "inter-agent",
+        "coordination",
+        "coop",
+        "federation",
+        "integration",
+        "symphony",
+        "kanban"
+      ],
+      "category": "Developer Tools",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "sync": {
+        "mode": "main"
+      }
+    },
+    {
+      "name": "amq-spec",
+      "description": "Parallel-research-then-converge design workflow between two agents. Structured phase-by-phase guidance for collaborative spec/design work via AMQ.",
+      "repository": "https://github.com/avivsinai/agent-message-queue",
+      "source": {
+        "source": "github",
+        "repo": "avivsinai/agent-message-queue",
+        "ref": "main",
+        "sha": "1e6293ddb3bbdd30daf5dc8692edc490cf9aae67"
+      },
+      "version": "1e6293ddb3bb",
+      "keywords": [
+        "spec",
+        "design",
+        "collaborative",
+        "agents",
+        "parallel-research",
+        "amq",
+        "coordination"
+      ],
+      "category": "Developer Tools",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "sync": {
+        "mode": "main"
+      }
+    },
+    {
+      "name": "amq-board",
+      "description": "/board opens a side panel with the AMQ fleet board: what waits on you, counts, source status and age, refreshed every minute while open",
+      "repository": "https://github.com/avivsinai/agent-message-queue",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/avivsinai/agent-message-queue.git",
+        "path": "plugins/amq-board",
+        "ref": "main",
+        "sha": "1e6293ddb3bbdd30daf5dc8692edc490cf9aae67"
+      },
+      "version": "1e6293ddb3bb",
+      "keywords": [
+        "amq",
+        "board",
+        "agents",
+        "coordination",
+        "panel"
+      ],
+      "category": "Developer Tools",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "sync": {
+        "mode": "main"
+      }
+    },
+    {
+      "name": "langfuse",
+      "description": "Langfuse observability - query traces, debug exceptions, analyze sessions, manage prompts and datasets via MCP tools. First LLM observability skill for Claude Code and Codex.",
+      "repository": "https://github.com/avivsinai/langfuse-mcp",
+      "source": {
+        "source": "github",
+        "repo": "avivsinai/langfuse-mcp",
+        "ref": "main",
+        "sha": "8f6143f1f081886ff51615425bb2ba59d0436291"
+      },
+      "version": "8f6143f1f081",
+      "keywords": [
+        "langfuse",
+        "observability",
+        "traces",
+        "llm",
+        "prompts",
+        "datasets",
+        "debugging",
+        "telemetry",
+        "mcp"
+      ],
+      "category": "Observability",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "sync": {
+        "mode": "main"
+      }
+    },
+    {
+      "name": "sabx",
+      "description": "SABnzbd CLI - control downloads, queues, RSS feeds, speed limits, and automation via terminal. Full API parity with SABnzbd REST API.",
+      "repository": "https://github.com/avivsinai/sabx",
+      "source": {
+        "source": "github",
+        "repo": "avivsinai/sabx",
+        "ref": "main",
+        "sha": "6be611de9c07773b2377902b49d36df939c4291a"
+      },
+      "version": "6be611de9c07",
+      "keywords": [
+        "sabnzbd",
+        "usenet",
+        "downloads",
+        "nzb",
+        "queue",
+        "automation",
+        "cli",
+        "rss"
+      ],
+      "category": "Automation",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "sync": {
+        "mode": "main"
+      }
+    },
+    {
+      "name": "bkt",
+      "description": "Bitbucket CLI - manage repositories, pull requests, branches, issues, webhooks, and pipelines for both Data Center and Cloud. Mirrors gh ergonomics with JSON/YAML output.",
+      "repository": "https://github.com/avivsinai/bitbucket-cli",
+      "source": {
+        "source": "github",
+        "repo": "avivsinai/bitbucket-cli",
+        "ref": "master",
+        "sha": "96d2e83c9db889b73c641c21098eda5797da6365"
+      },
+      "version": "96d2e83c9db8",
+      "keywords": [
+        "bitbucket",
+        "git",
+        "pr",
+        "pull-request",
+        "ci",
+        "pipeline",
+        "devops",
+        "cli",
+        "datacenter",
+        "cloud"
+      ],
+      "category": "Developer Tools",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "sync": {
+        "mode": "main"
+      }
+    },
+    {
+      "name": "jk",
+      "description": "Jenkins CLI - GitHub CLI-style interface for Jenkins controllers. Manage jobs, pipelines, runs, logs, artifacts, credentials, nodes, queues, and plugins.",
+      "repository": "https://github.com/avivsinai/jenkins-cli",
+      "source": {
+        "source": "github",
+        "repo": "avivsinai/jenkins-cli",
+        "ref": "main",
+        "sha": "30ef5dda638621be8726638745105187c77706c6"
+      },
+      "version": "30ef5dda6386",
+      "keywords": [
+        "jenkins",
+        "ci",
+        "cd",
+        "pipeline",
+        "builds",
+        "devops",
+        "cli",
+        "automation"
+      ],
+      "category": "Developer Tools",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "sync": {
+        "mode": "main"
+      }
+    },
+    {
+      "name": "skill-authoring",
+      "description": "Author and eval agent skills: write-skills (triggers, leading words, progressive disclosure, failure modes to prune) and eval-skills (blind golden-case runs in fresh subagents, judged against a bar, gap-driven edits). Vendored from dzhng/skills (MIT).",
+      "repository": "https://github.com/avivsinai/skill-authoring",
+      "source": {
+        "source": "github",
+        "repo": "avivsinai/skill-authoring",
+        "ref": "main",
+        "sha": "f10139d8e771fd020a32e0c5a132d27507c9c2e0"
+      },
+      "version": "f10139d8e771",
+      "keywords": [
+        "skills",
+        "authoring",
+        "eval",
+        "skill-writing",
+        "progressive-disclosure",
+        "agent-skills",
+        "workflow"
+      ],
+      "category": "Developer Tools",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "sync": {
+        "mode": "main"
+      }
+    },
+    {
+      "name": "yoetz",
+      "description": "LLM council, bundler, and multimodal gateway - multi-model consensus, code review, image/video generation, and browser fallback for coding agents.",
+      "repository": "https://github.com/avivsinai/yoetz",
+      "source": {
+        "source": "github",
+        "repo": "avivsinai/yoetz",
+        "ref": "main",
+        "sha": "4bb149ae566214e2873457a485b5f8335da903f4"
+      },
+      "version": "4bb149ae5662",
+      "keywords": [
+        "llm",
+        "council",
+        "multimodal",
+        "code-review",
+        "bundler",
+        "ai",
+        "cli",
+        "agents"
+      ],
+      "category": "AI Tools",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "sync": {
+        "mode": "main"
+      }
+    },
+    {
+      "name": "israel-services",
+      "description": "Access Israeli citizen services, including health and banking workflows, directly from the CLI.",
+      "repository": "https://github.com/avivsinai/israel-services",
+      "source": {
+        "source": "github",
+        "repo": "avivsinai/israel-services",
+        "ref": "main",
+        "sha": "b4ae52c38211a2f60c57a6f702a808f75c27a618"
+      },
+      "version": "b4ae52c38211",
+      "keywords": [
+        "israel",
+        "health",
+        "banking",
+        "clalit",
+        "poalim",
+        "healthcare",
+        "securities"
+      ],
+      "category": "Automation",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "sync": {
+        "mode": "main"
+      }
+    },
+    {
+      "name": "shaon",
+      "description": "Rust CLI, MCP server, and skill for personal attendance, payslips, salary, and related self-service tasks on your own Hilan account.",
+      "repository": "https://github.com/avivsinai/shaon",
+      "source": {
+        "source": "github",
+        "repo": "avivsinai/shaon",
+        "ref": "main",
+        "sha": "e98e71cd2e9a211343c7e7d965e6eb68625cd79a"
+      },
+      "version": "e98e71cd2e9a",
+      "keywords": [
+        "attendance",
+        "payslip",
+        "salary",
+        "hilan",
+        "hilanet",
+        "hr",
+        "israel"
+      ],
+      "category": "Developer Tools",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "sync": {
+        "mode": "main"
+      }
+    },
+    {
+      "name": "finding-unknowns",
+      "description": "Find and resolve your unknowns before, during, and after implementation - quadrant classification (known/unknown x known/unknown) routed to blindspot pass, interview, directions & prototypes, reference hunt, change-led plan, deviations log, and a quiz gate. Based on Thariq Shihipar's 'A Field Guide to Fable: Finding Your Unknowns'.",
+      "repository": "https://github.com/avivsinai/finding-unknowns",
+      "source": {
+        "source": "github",
+        "repo": "avivsinai/finding-unknowns",
+        "ref": "main",
+        "sha": "4427147a232d734d53f0b57ce0623eab5e50e0c7"
+      },
+      "version": "4427147a232d",
+      "keywords": [
+        "unknowns",
+        "blindspot",
+        "planning",
+        "interview",
+        "prototype",
+        "quiz",
+        "agentic-coding",
+        "workflow"
+      ],
+      "category": "Developer Tools",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "sync": {
+        "mode": "main"
+      }
+    },
+    {
+      "name": "snagline",
+      "description": "Operate within a Snagline support fabric's trust boundary: open or inspect only the deployment-bound session case, consume inert advice through the operator-run front, keep confidential summaries out of argv and Buzz, treat advice as inert text, and verify SSP artifacts. An agent never holds the edge socket, UID, or credentials. Exact API and field bounds live in the Snagline repository.",
+      "repository": "https://github.com/avivsinai/snagline",
+      "source": {
+        "source": "github",
+        "repo": "avivsinai/snagline",
+        "ref": "main",
+        "sha": "80b4ffc1aab76cd74fa7c58b8d09933ce618ed04"
+      },
+      "version": "80b4ffc1aab7",
+      "keywords": [
+        "snagline",
+        "support",
+        "advice",
+        "case",
+        "ssp",
+        "buzz",
+        "agent",
+        "fabric"
+      ],
+      "category": "Developer Tools",
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "sync": {
+        "mode": "main"
+      }
+    }
+  ]
+}
