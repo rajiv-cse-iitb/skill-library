@@ -12,9 +12,13 @@ Codex (OpenAI), Claude Code (Anthropic) and Muse Code (Meta), plus community col
 skill-library/
 ├── INDEX.md          # every skill: name, description, path (auto-generated)
 ├── skills.json       # same index as machine-readable JSON
+├── SOURCES.md        # upstream repo + pinned commit per source (auto-generated)
+├── sources.json      # machine-readable source manifest
 ├── tools/
 │   ├── build_index.py   # rescan and regenerate INDEX.md + skills.json
+│   ├── sync_sources.py  # pull upstream updates into the library, then reindex
 │   └── install.sh       # symlink a skill into an agent's discovery dir
+├── .github/workflows/skill-index.yml  # CI: rebuild on main, freshness check on PRs
 ├── codex/
 │   └── official/openai-skills/          # github.com/openai/skills
 ├── claude/
@@ -60,9 +64,15 @@ Or copy the skill folder into the agent's skills directory by hand.
 
 ## Refresh the library
 
+Every source repo is tracked in `sources.json` (upstream URL + pinned commit).
+`tools/sync_sources.py` re-clones each upstream – at its latest stable tag with
+`--stable`, else the default branch – mirrors the changes in, updates the
+manifest and rebuilds the index:
+
 ```bash
-for repo in */*/*/ shared/community/*/; do [ -d "$repo/.git" ] && git -C "$repo" pull --ff-only --depth 1; done
-python3 tools/build_index.py
+python3 tools/sync_sources.py                     # dry-run: show what changed upstream
+python3 tools/sync_sources.py --stable --apply     # pull latest stable releases + reindex
+python3 tools/sync_sources.py muse/community/oh-my-musecode --apply   # just one repo
 ```
 
 ## Compatibility notes

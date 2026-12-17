@@ -1,0 +1,52 @@
+[
+  {
+    "path": "claude/official/anthropics-skills",
+    "url": "https://github.com/anthropics/skills",
+    "commit": "c82f95bc9d46711013adb11f692bcd915f559ce0"
+  },
+  {
+    "path": "codex/official/openai-skills",
+    "url": "https://github.com/openai/skills",
+    "commit": "49f948faa9258a0c61caceaf225e179651397431"
+  },
+  {
+    "path": "muse/community/awesome-muse-code",
+    "url": "https://github.com/metacpp/awesome-muse-code",
+    "commit": "7060f59100c806bbf84eb6a5e9498a83770cbeb8"
+  },
+  {
+    "path": "muse/community/congestion-control",
+    "url": "https://github.com/m15079hn/congestion-control",
+    "commit": "68d8d03d87465c46ca3fa7a2547a6163abf75f79"
+  },
+  {
+    "path": "muse/community/musescod",
+    "url": "https://github.com/manijx/musescod",
+    "commit": "40b66ba47cea325e878c967cc4de0f4cbd6d16f6"
+  },
+  {
+    "path": "muse/community/muse-skills",
+    "url": "https://github.com/gustavomunix/muse-skills",
+    "commit": "86c36c72f082678e532cd2fef7813876a70b7a5f"
+  },
+  {
+    "path": "muse/community/oh-my-musecode",
+    "url": "https://github.com/hypery11/oh-my-musecode",
+    "commit": "d65c0f8b1749294505fe185aff5811676acc2911"
+  },
+  {
+    "path": "muse/official/muse-code-sdk",
+    "url": "https://github.com/meta-models/muse-code-sdk",
+    "commit": "8fb837bf57f8b1d5f2e0af8e11effcb58280e998"
+  },
+  {
+    "path": "shared/community/delegate-to-muse",
+    "url": "https://github.com/troioi-vn/muse-skill",
+    "commit": "c7f9b2039515f04ae886f384788d09ef300faccf"
+  },
+  {
+    "path": "shared/community/skills-marketplace",
+    "url": "https://github.com/avivsinai/skills-marketplace",
+    "commit": "244c0919173ee5e6ef5ac90dfcf13966d549a6bd"
+  }
+]
